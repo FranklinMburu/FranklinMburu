@@ -45,7 +45,7 @@ Nairobi, Kenya
 - Structured event logging for auditability and compliance
 - Performance-optimized for latency-sensitive workloads
 
-Repo: `[Adding repo link]`
+Code: private research repo — architecture walkthrough on request
 
 **2. Supplier Inventory Management System**
 - Flask backend with React frontend, PostgreSQL backbone
@@ -53,7 +53,7 @@ Repo: `[Adding repo link]`
 - Comprehensive audit logging for inventory transactions
 - Normalized schema design with integrity constraints
 
-Repo: `[Adding repo link]`
+Code: private repo — walkthrough on request
 
 **3. AI Reasoning & Memory Pipeline**
 - FastAPI service with LangChain orchestration and ChromaDB vector storage
@@ -61,7 +61,24 @@ Repo: `[Adding repo link]`
 - Controlled execution with validation guardrails
 - Structured logging for observability and debugging
 
-Repo: `[Adding repo link]`
+Code: private repo — walkthrough on request
+
+**4. Mini Agentic AI**
+- Multi-agent orchestrator coordinating Planner, Coder and Reviewer roles (FastAPI, WebSockets, Gemini)
+- Real-time event streaming, schema validation of agent outputs, state snapshots and sandboxed file operations
+
+Code: [github.com/FranklinMburu/mini-agentic-ai](https://github.com/FranklinMburu/mini-agentic-ai) · [Case study](https://franklins-portfolio-v1.vercel.app/projects/mini-agentic-ai)
+
+**5. Nairobi Urban Flood Catastrophe Model — Kenya Re AI4Insurance Hackathon 2026 (Team Lead)**
+- Auditable catastrophe-loss engine: hazard → exposure → vulnerability → financial loss → portfolio risk → human decision
+- Input validation rules that stop a run instead of silently correcting data
+
+Code: [github.com/FranklinMburu/Nairobi-flood-cat-model](https://github.com/FranklinMburu/Nairobi-flood-cat-model) · [Live demo](https://nairobi-flood-cat-model.vercel.app/) · [Case study](https://franklins-portfolio-v1.vercel.app/projects/nairobi-flood-cat-model)
+
+**6. Job App OS (Vision 2060)**
+- AI job-application assistant (React, TypeScript, Gemini, Firebase) that drafts applications from verified profile facts only, leaving gaps visible instead of inventing qualifications
+
+Code: [github.com/FranklinMburu/job-app-OS](https://github.com/FranklinMburu/job-app-OS) · [Live](https://job-app-os-kappa.vercel.app/)
 
 ---
 
