@@ -80,11 +80,11 @@ Code: [github.com/FranklinMburu/Nairobi-flood-cat-model](https://github.com/Fran
 
 Code: [github.com/FranklinMburu/mini-agentic-ai](https://github.com/FranklinMburu/mini-agentic-ai) · [Case study](https://franklins-portfolio-v1.vercel.app/projects/mini-agentic-ai)
 
-**4. Cloudoon Checkout**
-- Hosting product selection and checkout: Django 5 + DRF + PostgreSQL API, React 19 + TypeScript front end
-- Stripe (test mode), Google and GitHub OAuth; about 830 tests in CI
+**4. Autonomous Content Studio**
+- Turns a topic into a finished, fact-checked, animated YouTube Short using only free tools: script (Gemini) → fact check against sources → narration → animation → captions → video plus a review report
+- Runs end to end on GitHub Actions; pipeline, studio and test suites in one repository; 700+ commits
 
-Code: [github.com/FranklinMburu/cloudoon-checkout](https://github.com/FranklinMburu/cloudoon-checkout)
+Code: [github.com/FranklinMburu/Autonomous-content-studio](https://github.com/FranklinMburu/Autonomous-content-studio)
 
 **5. ailayer — Shared LLM Gateway**
 - Dependency-free Python gateway over four LLM providers with automatic fallback and JSON-output validation
@@ -92,14 +92,26 @@ Code: [github.com/FranklinMburu/cloudoon-checkout](https://github.com/FranklinMb
 
 [Case study](https://franklins-portfolio-v1.vercel.app/projects/ailayer)
 
-**6. Job App OS (Vision 2060)**
-- AI job-application assistant (React, TypeScript, Gemini, Firebase) that drafts applications from verified profile facts only, leaving gaps visible instead of inventing qualifications
+**6. XAUUSD Crossover Research Engine**
+- Reproducible event-study pipeline: data ingest and quality validation, event detection, outcome analysis and out-of-sample checks, with pinned dependencies and pytest
+- Reports an honest result: on 47 trading days of real data, no demonstrated edge
 
-Code: [github.com/FranklinMburu/job-app-OS](https://github.com/FranklinMburu/job-app-OS) · [Live](https://job-app-os-kappa.vercel.app/)
+Code: [github.com/FranklinMburu/xauusd-crossover-research](https://github.com/FranklinMburu/xauusd-crossover-research)
 
 ---
 
 ## Additional Projects
+
+**Cloudoon Checkout**
+- Hosting product selection and checkout: Django 5 + DRF + PostgreSQL API, React 19 + TypeScript front end
+- Stripe (test mode), Google and GitHub OAuth; about 830 tests in CI
+
+Code: [github.com/FranklinMburu/cloudoon-checkout](https://github.com/FranklinMburu/cloudoon-checkout)
+
+**Job App OS (Vision 2060)**
+- AI job-application assistant (React, TypeScript, Gemini, Firebase) that drafts applications from verified profile facts only, leaving gaps visible instead of inventing qualifications
+
+Code: [github.com/FranklinMburu/job-app-OS](https://github.com/FranklinMburu/job-app-OS) · [Live](https://job-app-os-kappa.vercel.app/)
 
 **Multi-Layer Trading Execution Engine**
 - Modular architecture: signal ingestion → validation → execution → monitoring
@@ -158,3 +170,4 @@ Private repository — architecture walkthrough available on request
 - **LinkedIn**: https://www.linkedin.com/in/franklin-mburu/
 - **GitHub**: https://github.com/FranklinMburu
 - **Email**: franklinmburu05@gmail.com
+- **CV**: https://franklins-portfolio-v1.vercel.app/assets/Franklin_Mburu_Kamande_CV.pdf
